@@ -9,9 +9,9 @@ function App() {
     const tl = gsap.timeline();
 
     tl.to(".vi-mask-group", {
-      rotate: 10,
+      rotate: 20,
       duration: 2,
-      ease: "Power4.easeInOut",
+      ease: "Power10.easeInOut",
       transformOrigin: "50% 50%",
     }).to(".vi-mask-group", {
       scale: 10,
@@ -80,13 +80,13 @@ function App() {
     main?.addEventListener("mousemove", function (e) {
       const xMove = (e.clientX / window.innerWidth - 0.5) * 40;
       gsap.to(".main .text", {
-        x: `${xMove * 0.4}%`,
+        x: `${xMove}%`,
       });
       gsap.to(".sky", {
         x: xMove,
       });
       gsap.to(".bg", {
-        x: xMove * 1.7,
+        x: xMove * 2,
       });
     });
   }, [showContent]);
